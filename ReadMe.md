@@ -56,6 +56,6 @@
 ## 🌠 Links
 
 [![Website](https://img.shields.io/badge/skayizen.fr-6f42c1?style=for-the-badge)](https://skayizen.fr)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/EAcVH8bYe5)
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/gQQwFQd7Jy)
 
 🌙
