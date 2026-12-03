@@ -3,8 +3,6 @@
 💻 Développeur IA / Data · étudiant en 3ᵉ année (IA & Data) · freelance
 🌍 France • 🇫🇷 / 🇷🇴
 
-🔎 **Ouvert à une alternance ou un stage** en IA / data. Détails sur demande.
-
 🌐 **https://skayizen.fr**
 
 ---
