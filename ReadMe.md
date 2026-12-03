@@ -1,6 +1,6 @@
 # 🌌 SkayiZen
 
-💻 Développeur IA / Data · étudiant en 3ᵉ année (IA & Data) · freelance
+💻 Développeur IA / Data · étudiant en 3ᵉ année (IA & Data) · freelance<br>
 🌍 France • 🇫🇷 / 🇷🇴
 
 🌐 **https://skayizen.fr**
@@ -28,7 +28,7 @@
 | 📈 **Monitoring VPS** | Supervision temps réel (CPU, RAM, disque, réseau) avec alertes | Node.js, React, PM2, WireGuard |
 | 🗂️ **Dashboards de gestion** | Deux applications web pour un serveur de jeu en ligne : personnel, paie, stocks, finances | Next.js, TypeScript, Prisma, MySQL, PostgreSQL |
 | 🤖 **Bots Discord** | Support client, tickets, modération automatisée, anti-raid | Java, JDA |
-| ⛏️ **Plugin Minecraft** | Ancien projet : plugin de serveur avec données persistantes | Java, MongoDB |
+| ⛏️ **Plugin Minecraft** | Ancien projet : plugin de modération avec système de signalement (reports) des joueurs, connecté à une base de données | Java, MongoDB |
 
 ---
 
